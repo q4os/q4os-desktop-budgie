@@ -9,17 +9,9 @@ Package: q4os-desktop-budgie
 Architecture: all
 Pre-Depends: q4os-desktop, budgie-desktop
 Depends:
-Recommends: budgie-hotcorners-applet, budgie-indicator-applet, budgie-previews-applet, budgie-quicknote-applet, budgie-recentlyused-applet, budgie-trash-applet, budgie-weathershow-applet, budgie-window-mover-applet, budgie-workspace-wallpaper-applet
+Recommends: budgie-control-center, budgie-hotcorners-applet, budgie-indicator-applet, budgie-previews-applet, budgie-quicknote-applet, budgie-recentlyused-applet, budgie-trash-applet, budgie-weathershow-applet, budgie-window-mover-applet, budgie-workspace-wallpaper-applet, network-manager-gnome, gnome-terminal, nautilus, lightdm, slick-greeter
 Conflicts:
 Provides:
 Replaces:
 Breaks:
 Description: Budgie desktop metapackage
-
-#to recommends:
-#   budgie-control-center
-#   network-manager-gnome
-#   gnome-terminal
-#   nautilus
-#   lightdm
-#   slick-greeter
